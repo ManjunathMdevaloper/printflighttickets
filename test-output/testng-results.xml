@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-09T21:57:51 IST" name="Default suite" finished-at="2025-11-09T21:58:29 IST" duration-ms="37592">
+    <groups>
+    </groups>
+    <test started-at="2025-11-09T21:57:51 IST" name="Default test" finished-at="2025-11-09T21:58:29 IST" duration-ms="37592">
+      <class name="com.printflighttck.tests.TestCases">
+        <test-method is-config="true" signature="launchChromeBrowser()[pri:0, instance:com.printflighttck.tests.TestCases@4681c175]" started-at="2025-11-09T21:57:51 IST" name="launchChromeBrowser" finished-at="2025-11-09T21:58:01 IST" duration-ms="9844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchChromeBrowser -->
+        <test-method signature="searchFlighttickets()[pri:1, instance:com.printflighttck.tests.TestCases@4681c175]" started-at="2025-11-09T21:58:01 IST" name="searchFlighttickets" finished-at="2025-11-09T21:58:22 IST" duration-ms="20734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchFlighttickets -->
+        <test-method signature="openGoogleInNewTab()[pri:2, instance:com.printflighttck.tests.TestCases@4681c175]" started-at="2025-11-09T21:58:22 IST" name="openGoogleInNewTab" finished-at="2025-11-09T21:58:28 IST" duration-ms="6480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openGoogleInNewTab -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.printflighttck.tests.TestCases@4681c175]" started-at="2025-11-09T21:58:28 IST" name="closeBrowser" finished-at="2025-11-09T21:58:29 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.printflighttck.tests.TestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
